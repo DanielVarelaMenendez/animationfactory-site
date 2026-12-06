@@ -5,7 +5,7 @@
 <h1>Privacy Policy</h1>
 <p class="muted">AnimationFactory · Last updated: 6 December 2026</p>
 
-<p>AnimationFactory is a private tool used by one creator for their own TikTok account. This page explains
+<p>AnimationFactory is a private tool used by one creator for their own TikTok and Instagram accounts. This page explains
 exactly what data it handles. This website itself is static: it has no accounts, no forms, no analytics and
 no cookies.</p>
 
@@ -18,11 +18,24 @@ no cookies.</p>
 </ul>
 <p>The tool only requests the permissions <code>user.info.basic</code> and <code>video.upload</code>.</p>
 
+<h2>1b. What the tool receives from Instagram</h2>
+<ul>
+  <li>When the creator connects their Instagram account (Instagram API with Unified login, through their own Meta
+      business portfolio): an access token, the account's numeric id, username and display name.</li>
+  <li>When a Reel is published (Content Publishing API): the id and link of the published Reel, and later its
+      view and like counts.</li>
+</ul>
+<p>The tool uses only the permissions <code>instagram_basic</code>, <code>instagram_content_publish</code> and, for
+view counts, <code>instagram_manage_insights</code>, and only for the creator's own accounts. It does not use any
+advertising, messaging or comment data, even where Meta's login template lists those permissions.</p>
+
 <h2>2. What it does with that data</h2>
 <ul>
   <li>The display name is shown inside the tool to confirm which account is connected.</li>
   <li>The tokens are used only to upload the creator's videos to the creator's own inbox and to check the upload
       status.</li>
+  <li>The Instagram token is used only to publish the creator's own approved videos as Reels on the creator's own
+      account and to read the statistics of those Reels.</li>
   <li>Nothing is used for advertising, profiling, analytics about other people, or any other purpose.</li>
 </ul>
 
@@ -34,7 +47,9 @@ and the tool does not collect data about anyone other than the connected account
 <h2>4. Retention and deletion</h2>
 <p>Tokens are kept until the account is disconnected. Pressing Disconnect in the tool revokes the token at TikTok
 and deletes the local copy at once. Access can also be removed from the TikTok app under Settings → Security
-&amp; permissions → Apps and services. Deleting the tool's local data folder removes everything it holds.</p>
+&amp; permissions → Apps and services. For Instagram, Disconnect deletes the local token at once; access can also be
+removed in Meta Business Suite (Settings → Apps) or by removing the app from the business portfolio, which ends the
+token immediately. Deleting the tool's local data folder removes everything it holds.</p>
 
 <h2>5. Children</h2>
 <p>The tool is not directed at children and is not used by anyone other than its creator.</p>
