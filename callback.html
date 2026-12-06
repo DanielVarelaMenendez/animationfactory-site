@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting… · AnimationFactory</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Connecting to TikTok…</h1>
+<p id="msg">Returning you to AnimationFactory on this computer.</p>
+<p class="muted">This page only passes TikTok's answer on to the AnimationFactory app running on your own computer
+(<code>localhost</code>). It stores nothing and sends nothing anywhere else.</p>
+<script>
+  // Fixed destination: the factory's own callback on this machine. Only the query string (code/state/error) is forwarded.
+  var target = "http://localhost:8800/oauth/tiktok/callback" + window.location.search;
+  if (window.location.search) {
+    window.location.replace(target);
+  } else {
+    document.getElementById("msg").textContent = "Nothing to forward. Start from the Connect button in AnimationFactory.";
+  }
+</script>
+<noscript><p>JavaScript is needed to continue. Open <a href="http://localhost:8800/oauth/tiktok/callback">the AnimationFactory callback</a> with the same address parameters.</p></noscript>
+</main></body></html>
